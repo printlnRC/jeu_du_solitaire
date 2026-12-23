@@ -1,0 +1,11 @@
+[package]
+name = "jeu_du_solitaire"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "jeu_du_solitaire"
+path = "main.rs"
+
+[dependencies]
+rand = "0.8"
